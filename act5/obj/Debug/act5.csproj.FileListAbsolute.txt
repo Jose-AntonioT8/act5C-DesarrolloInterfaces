@@ -1,0 +1,7 @@
+G:\DesarrolloDeInterfaces\c#\act5\act5\bin\Debug\act5.exe.config
+G:\DesarrolloDeInterfaces\c#\act5\act5\bin\Debug\act5.exe
+G:\DesarrolloDeInterfaces\c#\act5\act5\bin\Debug\act5.pdb
+G:\DesarrolloDeInterfaces\c#\act5\act5\obj\Debug\act5.csproj.AssemblyReference.cache
+G:\DesarrolloDeInterfaces\c#\act5\act5\obj\Debug\act5.csproj.CoreCompileInputs.cache
+G:\DesarrolloDeInterfaces\c#\act5\act5\obj\Debug\act5.exe
+G:\DesarrolloDeInterfaces\c#\act5\act5\obj\Debug\act5.pdb
